@@ -34,7 +34,8 @@
   function recordAttempt(kind, payload) {
     if (!api.token()) return Promise.reject(new Error('Sign in to save test attempts.'));
     if (kind === 'pyq') return api.request('/api/v1/pyq/attempts', { method: 'POST', body: payload || {} });
-    return Promise.reject(new Error('This attempt type is not yet connected to the Cloudflare test-attempt API.'));
+    var body = Object.assign({}, payload || {}, { kind: String(kind || 'mock') });
+    return api.request('/api/v1/attempts', { method: 'POST', body: body });
   }
   w.addEventListener('hashchange', function () { w.setTimeout(function () { var p = pageInfo(); trackPageView(p.route, p.title); }, 150); });
   w.VENU_DATA = { saveProfile: saveProfile, startSession: startSession, endSession: endSession, recordAttempt: recordAttempt, recordEvent: recordEvent, trackPageView: trackPageView };
