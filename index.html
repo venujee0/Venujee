@@ -11,7 +11,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif:wght@600;700&family=Noto+Serif+Devanagari:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="styles.css?v=18">
+<link rel="stylesheet" href="styles.css?v=19">
 <link rel="stylesheet" href="src/features/mock-tests/class-11/mathematics/chapter-01-sets-relations/watermark.css?v=2">
 <script>window.addEventListener("error",function(e){var a=document.getElementById("app");if(a){a.innerHTML="<div class=\"in\" style=\"padding:24px\"><h2>Venu JEE loading error</h2><p>"+String(e.message||"JavaScript error").replace(/[&<>]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})+"</p><small>"+String(e.filename||"")+"</small></div>";}});window.addEventListener("unhandledrejection",function(e){var a=document.getElementById("app");if(a){a.innerHTML="<div class=\"in\" style=\"padding:24px\"><h2>Venu JEE loading error</h2><p>"+String(e.reason&&e.reason.message||e.reason||"Promise error").replace(/[&<>]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})+"</p></div>";}});</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
@@ -27,7 +27,7 @@
   <a class="brand" href="#home">Venu <i>JEE</i></a>
   <button type="button" id="venu-profile-open" class="venu-profile-chip is-left" onclick="location.hash='login'"><span class="venu-avatar">☺</span><span class="venu-name-txt">Profile</span></button><script>(function(){try{var p=JSON.parse(sessionStorage.getItem("venu.guestProfile")||sessionStorage.getItem("venu.profileDraft")||localStorage.getItem("venu.savedProfile")||"null");if(p&&p.name){var el=document.querySelector("#venu-profile-open .venu-name-txt");if(el)el.textContent=String(p.name).trim();}}catch(e){}})();</script>
   <div class="topr">
-    <div id="venu-auth-controls" class="venu-auth-controls"><button type="button" class="homebtn" id="venu-help-open" onclick="location.hash='help'">Help</button></div>
+    <div id="venu-auth-controls" class="venu-auth-controls"><button type="button" class="homebtn vj-bell-btn" id="venu-notif-open" aria-label="Notifications" title="Notifications">🔔<span class="vj-bell-badge" id="venu-bell-badge" hidden>0</span></button><button type="button" class="homebtn" id="venu-help-open" onclick="location.hash='help'">Help</button></div>
     <a class="homebtn" id="homebtn" href="#home" hidden>Home</a>
   </div>
 </div></header>
@@ -40,7 +40,7 @@
 </div></nav>
 <!-- Cloudflare API and application data services -->
 <script src="https://accounts.google.com/gsi/client" async defer></script>
-<script src="src/core/cloudflare-api.js?v=4"></script>
+<script src="src/core/cloudflare-api.js?v=5"></script>
 <script src="src/database/cloudflare-data.js?v=2"></script>
 <script src="src/core/storage.js?v=1"></script>
 <script src="src/core/theme.js?v=1"></script>
@@ -59,6 +59,6 @@
 <script src="src/visuals/diagrams/mindmap-engine.js?v=1"></script>
 <script src="src/visuals/diagrams/topic-specific-2d.js?v=2"></script>
 <script src="src/visuals/engines/topic-specific-3d.js?v=1"></script>
-<script src="src/classes/class-11/content-loader.js?v=143"></script>
+<script src="src/classes/class-11/content-loader.js?v=144"></script>
 </body>
 </html>

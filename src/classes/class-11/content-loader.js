@@ -2682,7 +2682,7 @@ var style=document.createElement('style');style.textContent='@keyframes venu-spi
 function loadFastBundle(){
  // Load auth.js immediately so Profile, Help and Login/Home appear without waiting for all study material
  var authEl=document.createElement('script');
- authEl.src='src/features/auth/auth.js?v=8';
+ authEl.src='src/features/auth/auth.js?v=9';
  authEl.async=false;
  document.body.appendChild(authEl);
 
@@ -2691,7 +2691,7 @@ function loadFastBundle(){
  el.async=false;
  el.onload=function(){
   var el2=document.createElement('script');
-  el2.src='dist/venu-bundle-2.js?v=38';
+  el2.src='dist/venu-bundle-2.js?v=39';
   el2.async=false;
   el2.onload=function(){loaded=allFiles.length;status();};
   el2.onerror=function(){loadBatch();};
