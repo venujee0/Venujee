@@ -5,6 +5,7 @@
   w.__VENU_AUTH_INIT__ = true;
   var api = w.VENU_CLOUDFLARE_API, data = w.VENU_DATA || {}, app = d.getElementById('app');
   var user = null, profile = null, role = 'guest', guest = false, busy = false, authScreen = 'login', pendingNote = '', pendingRoute = '';
+  var GOOGLE_CLIENT_ID = '701737721682-t7ngc8s97r2tg60rvqhlq0oc40bhft16.apps.googleusercontent.com';
   if (!api || !app) { console.error('Cloudflare sign-in could not start: API client or app mount missing.'); return; }
   function tr(en, hi) { return w.VENU_LANGUAGE === 'hi' ? hi : en; }
   function esc(v) { return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) { return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]); }); }
@@ -33,13 +34,35 @@
   }
   function loginView(note) {
     setScreen('login'); renderHeader(); if (d.getElementById('pager')) d.getElementById('pager').hidden = true;
-    app.innerHTML = '<section class="in auth-wrap"><div class="vj-login-split">' + vjBg() + '<div class="vj-login-right"><div class="vj-login-inner"><p class="auth-kicker">STUDENT PORTAL ACCESS</p><h1>'+tr('Welcome to Venu JEE!','Venu JEE में आपका स्वागत है!')+'</h1><p class="auth-lead">'+tr('Sign in with your Cloudflare-backed account or continue as a guest.','अपने खाते से लॉगिन करें या अतिथि के रूप में आगे बढ़ें।')+'</p><form id="venu-login-form" class="auth-form"><label>'+tr('Email address','ईमेल पता')+'</label><input id="venu-email" type="email" required maxlength="254" autocomplete="username"><label>'+tr('Password','पासवर्ड')+'</label><input id="venu-password" type="password" required maxlength="128" autocomplete="current-password"><button class="btn pri auth-submit" type="submit">'+tr('Sign in','लॉगिन करें')+'</button><p id="venu-auth-message" class="auth-message" role="status">'+esc(note || '')+'</p></form><div class="auth-links"><button type="button" id="venu-signup-open">'+tr('Create account','खाता बनाएँ')+'</button></div><div class="auth-divider">OR</div><button class="btn auth-guest" type="button" id="venu-guest">'+tr('Continue as Guest','अतिथि के रूप में आगे बढ़ें')+'</button><p class="auth-foot">'+tr('Guest data stays on this device session and is not uploaded.','अतिथि डेटा केवल इस डिवाइस के मौजूदा सेशन में रहता है।')+'</p></div></div></div></section>';
+    app.innerHTML = '<section class="in auth-wrap"><div class="vj-login-split">' + vjBg() + '<div class="vj-login-right"><div class="vj-login-inner"><p class="auth-kicker">STUDENT PORTAL ACCESS</p><h1>'+tr('Welcome to Venu JEE!','Venu JEE में आपका स्वागत है!')+'</h1><p class="auth-lead">'+tr('Sign in with your Cloudflare-backed account or continue as a guest.','अपने खाते से लॉगिन करें या अतिथि के रूप में आगे बढ़ें।')+'</p><form id="venu-login-form" class="auth-form"><label>'+tr('Email address','ईमेल पता')+'</label><input id="venu-email" type="email" required maxlength="254" autocomplete="username"><label>'+tr('Password','पासवर्ड')+'</label><input id="venu-password" type="password" required maxlength="128" autocomplete="current-password"><button class="btn pri auth-submit" type="submit">'+tr('Sign in','लॉगिन करें')+'</button><p id="venu-auth-message" class="auth-message" role="status">'+esc(note || '')+'</p></form><div class="auth-links"><button type="button" id="venu-signup-open">'+tr('Create account','खाता बनाएँ')+'</button></div><div id="venu-google-btn" style="display:flex;justify-content:center;margin:12px 0 4px"></div><div class="auth-divider">OR</div><button class="btn auth-guest" type="button" id="venu-guest">'+tr('Continue as Guest','अतिथि के रूप में आगे बढ़ें')+'</button><p class="auth-foot">'+tr('Guest data stays on this device session and is not uploaded.','अतिथि डेटा केवल इस डिवाइस के मौजूदा सेशन में रहता है।')+'</p></div></div></div></section>';
     d.getElementById('venu-login-form').onsubmit = function (e) {
       e.preventDefault(); if (busy) return; busy = true;
       var b = this.querySelector('button[type=submit]'); b.disabled = true;
       api.login(d.getElementById('venu-email').value.trim(), d.getElementById('venu-password').value).then(function (r) { return enter(r.user); }).catch(function (e) { msg('venu-auth-message', friendly(e), true); }).finally(function () { busy = false; b.disabled = false; });
     };
     d.getElementById('venu-signup-open').onclick = signupView;
+    (function mountGoogleBtn(tries) {
+      var host = d.getElementById('venu-google-btn');
+      if (!host) return;
+      if (w.google && w.google.accounts && w.google.accounts.id) {
+        try {
+          w.google.accounts.id.initialize({
+            client_id: GOOGLE_CLIENT_ID,
+            callback: function (resp) {
+              if (!resp || !resp.credential || busy) return;
+              busy = true;
+              api.loginWithGoogle(resp.credential)
+                .then(function (r) { return enter(r.user); })
+                .catch(function (e) { msg('venu-auth-message', friendly(e), true); })
+                .finally(function () { busy = false; });
+            }
+          });
+          w.google.accounts.id.renderButton(host, { theme: 'outline', size: 'large', width: 300, text: 'continue_with' });
+        } catch (_) {}
+      } else if (tries > 0) {
+        w.setTimeout(function () { mountGoogleBtn(tries - 1); }, 250);
+      }
+    })(24);
     d.getElementById('venu-guest').onclick = function () {
       try { sessionStorage.setItem('venu.guestMode', '1'); sessionStorage.removeItem('venu.guestProfile'); } catch (_) {}
       guest = true; user = null; profile = null; profileView(true);
