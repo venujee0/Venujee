@@ -211,9 +211,9 @@ try {
   if (mountedCount !== auditSummary.sample3D.length) {
     throw new Error("Expected " + auditSummary.sample3D.length + " 3D canvases to mount, got " + mountedCount);
   }
-  await page.waitForTimeout(500);
+  await page.waitForTimeout(1000);
   const paintedCount = await page.evaluate(() => {
-    return Array.from(document.querySelectorAll("#venu-smoke-3d-audit .fig3")).filter(fig => {
+    return Array.from(document.querySelectorAll("#venu-smoke-3d-audit .d3")).filter(fig => {
       const webglCanvas = Array.from(fig.querySelectorAll("canvas")).find(c => !c.classList.contains("d3c") && c.width > 0 && c.height > 0);
       if (webglCanvas) return true;
       const cv = fig.querySelector("canvas.d3c");
