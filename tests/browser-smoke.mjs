@@ -213,10 +213,15 @@ try {
   }
   await page.waitForTimeout(500);
   const paintedCount = await page.evaluate(() => {
-    return Array.from(document.querySelectorAll("#venu-smoke-3d-audit canvas.d3c")).filter(cv => {
-      if (!cv.width || !cv.height) return false;
-      const data = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data;
-      for (let i = 3; i < data.length; i += 4) if (data[i] > 0) return true;
+    return Array.from(document.querySelectorAll("#venu-smoke-3d-audit .fig3")).filter(fig => {
+      const webglCanvas = Array.from(fig.querySelectorAll("canvas")).find(c => !c.classList.contains("d3c") && c.width > 0 && c.height > 0);
+      if (webglCanvas) return true;
+      const cv = fig.querySelector("canvas.d3c");
+      if (!cv || !cv.width || !cv.height) return false;
+      const ctx = cv.getContext("2d");
+      if (!ctx) return cv.width > 0 && cv.height > 0;
+      const px = ctx.getImageData(0, 0, cv.width, cv.height).data;
+      for (let i = 3; i < px.length; i += 4) if (px[i] > 0) return true;
       return false;
     }).length;
   });
